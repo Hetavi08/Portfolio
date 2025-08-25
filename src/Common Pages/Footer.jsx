@@ -32,7 +32,7 @@ const Footer = () => {
           <div className="col-12 col-md-3 mb-4 mb-md-0">
             <strong className="d-block text-light">Follow Me</strong>
             <div className="d-flex justify-content-center justify-content-md-start align-items-center gap-2">
-              <span className="fs-6 fw-semibold text-light">in</span>
+              
               <a
                 href="https://www.instagram.com/hetavi_008?igsh=MWFoMTVmODJ6OG44Mg=="
                 target="_blank"
